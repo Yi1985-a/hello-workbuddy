@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hello-workbuddy · 一个用来练手的仓库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">GitHub Pages</p>
+    <h1>hello-workbuddy</h1>
+    <p class="lead">一个不写正经项目、只用来把 Git 协作流程走一遍的仓库。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/Yi1985-a/hello-workbuddy">查看源码</a>
+      <a class="btn" href="#flow">协作流程</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>这个仓库在干什么</h2>
+    <p>把「一个人在自己电脑上改代码」和「一群人围绕代码协作」之间的桥，完整走一遍。走完之后，下面这些概念会有肌肉记忆，而不是停留在名词解释上。</p>
+    <ul class="clean">
+      <li><b>仓库</b>——代码和它全部历史的容器</li>
+      <li><b>提交</b>——一次有说明的、可回溯的改动</li>
+      <li><b>分支</b>——让多个人并行干活而不互相踩脚的机制</li>
+      <li><b>Pull Request</b>——把改动摆到桌面上，让别人逐行挑毛病</li>
+      <li><b>Issue</b>——把「想法」变成「可追踪的任务」</li>
+    </ul>
+  </section>
+
+  <section id="flow">
+    <h2>一条完整的协作链路</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="num">01</span>
+        <h3>拉下来</h3>
+        <p>把远程仓库完整复制到本地，包括全部历史。</p>
+        <code>git clone git@github.com:Yi1985-a/hello-workbuddy.git</code>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>开分支</h3>
+        <p>永远不在 main 上直接改。分支名带语义，一眼看出要干什么。</p>
+        <code>git checkout -b feature/xxx</code>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>提交</h3>
+        <p>一个提交只做一件事。信息写清楚，半年后自己还看得懂。</p>
+        <code>git commit -m "docs: 说明改了什么"</code>
+      </div>
+      <div class="card">
+        <span class="num">04</span>
+        <h3>推送</h3>
+        <p>把本地分支传到远程，别人才能看见。</p>
+        <code>git push -u origin feature/xxx</code>
+      </div>
+      <div class="card">
+        <span class="num">05</span>
+        <h3>提 PR</h3>
+        <p>发起合并请求，附上改动说明，请人逐行审阅。</p>
+        <code>网页上点 Create pull request</code>
+      </div>
+      <div class="card">
+        <span class="num">06</span>
+        <h3>合并</h3>
+        <p>评审通过后合进 main，删掉临时分支，同步回本地。</p>
+        <code>git checkout main &amp;&amp; git pull</code>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>最容易踩的四个坑</h2>
+    <ol class="pits">
+      <li><b>把密钥提交上去。</b>密码、token、私钥一旦推送，即使立刻删除，commit 历史里仍然翻得出来，爬虫几分钟内就能抓走。所以 <code>.gitignore</code> 里第一件事就是挡掉它们。</li>
+      <li><b>提交信息写「update」。</b>等于什么都没说。半年后你想知道为什么改这一行，只能靠猜。</li>
+      <li><b>一个提交混好几件事。</b>把改格式和改逻辑塞在一起，出问题时没法只回滚其中一半。</li>
+      <li><b>在 main 上直接改。</b>没有分支就没有评审，没有评审就没有第二双眼睛。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>仓库结构</h2>
+    <pre class="tree">hello-workbuddy/
+├── README.md          项目说明与进度
+├── .gitignore         按技术栈分类的忽略规则
+└── docs/
+    ├── index.html     就是你现在看的这一页
+    └── style.css      样式</pre>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>由 <a href="https://www.workbuddy.cn">WorkBuddy</a> 协助搭建 · 托管于 GitHub Pages</p>
+  </div>
+</footer>
+
+</body>
+</html>

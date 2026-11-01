@@ -1,28 +1,139 @@
-# 操作系统
-.DS_Store
-Thumbs.db
-desktop.ini
+# ============================================
+# .gitignore · 国内常见技术栈通用模板
+# 原则：密钥、依赖、构建产物一律不入库
+# ============================================
 
-# 编辑器 / IDE
-.vscode/
-.idea/
-*.swp
-
-# 依赖
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# 环境变量与密钥（重要：绝不能提交）
+# ---------- 密钥与敏感信息（最重要，放最前） ----------
 .env
 .env.*
+!.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+*.keystore
 secrets.json
+secret.yaml
+credentials.json
+config.local.*
+application-local.yml
+application-local.properties
+
+# ---------- 操作系统 ----------
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ---------- 编辑器与 IDE ----------
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.history/
+
+# ---------- Java / Maven / Gradle ----------
+target/
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+.gradle/
+!gradle-wrapper.jar
+hs_err_pid*
+*.log
+log/
+logs/
+
+# ---------- Node / 前端 ----------
+node_modules/
+.pnpm-store/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.turbo/
 
 # 构建产物
 dist/
-build/
-*.log
+dist-ssr/
+.output/
+.nuxt/
+.next/
+.vite/
+coverage/
+
+# ---------- 微信小程序 / uni-app / Taro ----------
+unpackage/
+miniprogram_npm/
+project.private.config.json
+.hbuilderx/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+
+# ---------- Go ----------
+*.exe
+*.exe~
+*.dll
+*.test
+*.out
+vendor/
+
+# ---------- C / C++ ----------
+*.o
+*.obj
+*.a
+*.lib
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# ---------- .NET ----------
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+packages/
+
+# ---------- PHP / Laravel ----------
+/vendor/
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# ---------- 数据库与本地数据 ----------
+*.sqlite
+*.sqlite3
+*.db
+dump.rdb
+*.pid
+
+# ---------- 临时文件 ----------
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.rej
