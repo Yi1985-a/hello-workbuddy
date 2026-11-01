@@ -15,7 +15,7 @@
 ## 当前进度
 
 - [x] 创建仓库
-- [ ] 写第一份 README
+- [x] 写第一份 README
 - [ ] 提交第一个 Issue
 - [ ] 开第一条分支
 - [ ] 提第一个 Pull Request
