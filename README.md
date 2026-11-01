@@ -17,9 +17,11 @@
 - [x] 创建仓库
 - [x] 写第一份 README
 - [ ] 提交第一个 Issue
-- [ ] 开第一条分支
-- [ ] 提第一个 Pull Request
-- [ ] 合并进 main
+- [x] 开第一条分支
+- [x] 提第一个 Pull Request
+- [x] 合并进 main
+
+> 第一个 PR：[#1](https://github.com/Yi1985-a/hello-workbuddy/pull/1) —— 从 `feature/update-readme` 合入 `main`。
 
 ## 常用命令速查
 
