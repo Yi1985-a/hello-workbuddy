@@ -19,7 +19,7 @@
 
 - [x] 创建仓库
 - [x] 写第一份 README
-- [ ] 提交第一个 Issue
+- [x] 提交第一个 Issue
 - [x] 开第一条分支
 - [x] 提第一个 Pull Request
 - [x] 合并进 main
