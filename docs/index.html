@@ -2,107 +2,124 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hello-workbuddy · 一个用来练手的仓库</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yi1985-a · 个人主页</title>
+<meta name="description" content="个人主页、学习笔记与政府 AI 审计工作台介绍">
+<style>
+  :root{
+    --bg:#faf6ef; --card:#fffdf8; --ink:#22312e; --muted:#5f726c;
+    --teal:#0f766e; --teal-soft:#e0f2ef; --line:#e7ddcb; --accent:#c2410c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 64px}
+  header{padding:72px 0 40px;text-align:center}
+  .avatar{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#14b8a6);color:#fff;font-size:38px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:0 10px 28px rgba(15,118,110,.28)}
+  h1{font-size:34px;letter-spacing:.02em}
+  .tagline{color:var(--muted);margin-top:8px;font-size:17px}
+  .badges{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .badge{background:var(--teal-soft);color:var(--teal);border:1px solid #bfe3dd;padding:4px 14px;border-radius:999px;font-size:14px}
+  nav{display:flex;gap:8px;justify-content:center;margin:28px 0 8px;flex-wrap:wrap}
+  nav a{color:var(--ink);text-decoration:none;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:15px}
+  nav a:hover{border-color:var(--teal);color:var(--teal)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 36px;margin-top:26px;box-shadow:0 4px 18px rgba(60,50,30,.05)}
+  h2{font-size:23px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:6px;height:22px;background:var(--teal);border-radius:3px}
+  h3{font-size:17px;margin:20px 0 8px;color:var(--teal)}
+  p{margin:8px 0}
+  .muted{color:var(--muted)}
+  ul{padding-left:22px;margin:8px 0}
+  li{margin:5px 0}
+  .done{color:var(--teal)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:16px}
+  .mini{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+  .mini b{display:block;margin-bottom:6px}
+  .mini p{font-size:14.5px;color:var(--muted)}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0;font-size:15px}
+  .step{background:var(--teal-soft);color:var(--teal);padding:6px 14px;border-radius:999px;font-weight:600}
+  .arrow{color:var(--muted)}
+  .note{border-left:4px solid var(--accent);background:#fff7ed;padding:14px 18px;border-radius:0 12px 12px 0;margin-top:18px;font-size:15px}
+  code{background:#f1ead9;padding:2px 7px;border-radius:6px;font-size:14px;font-family:ui-monospace,Consolas,monospace}
+  a{color:var(--teal)}
+  footer{text-align:center;color:var(--muted);font-size:14px;margin-top:40px}
+  @media(max-width:600px){section{padding:26px 22px}h1{font-size:28px}header{padding-top:48px}}
+</style>
 </head>
 <body>
-
-<header class="hero">
-  <div class="wrap">
-    <p class="eyebrow">GitHub Pages</p>
-    <h1>hello-workbuddy</h1>
-    <p class="lead">一个不写正经项目、只用来把 Git 协作流程走一遍的仓库。</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="https://github.com/Yi1985-a/hello-workbuddy">查看源码</a>
-      <a class="btn" href="#flow">协作流程</a>
+<div class="wrap">
+  <header>
+    <div class="avatar">Y</div>
+    <h1>Yi1985-a</h1>
+    <p class="tagline">审计工作者 · 正在把 AI 用进真实工作里</p>
+    <div class="badges">
+      <span class="badge">政府审计</span>
+      <span class="badge">AI 应用</span>
+      <span class="badge">英语学习</span>
+      <span class="badge">Git / GitHub</span>
     </div>
-  </div>
-</header>
+    <nav>
+      <a href="#about">关于我</a>
+      <a href="#notes">学习笔记</a>
+      <a href="#workbench">AI 审计工作台</a>
+    </nav>
+  </header>
 
-<main class="wrap">
+  <section id="about">
+    <h2>关于我</h2>
+    <p>你好，我是 Yi1985-a，一名审计工作者，关注经济责任审计、财政审计和自然资源审计。</p>
+    <p>最近我和 AI 助理 Muse 一起，把日常工作一点点做成能用的工具：一个政府 AI 审计工作台、两个每天能实施的英语学习空间，还有这个亲手走完 GitHub 协作流程的仓库。</p>
+    <p class="muted">这个页面由 GitHub Pages 托管，源码就在本仓库的 <code>docs/</code> 目录，改完推送即自动更新。</p>
+  </section>
 
-  <section>
-    <h2>这个仓库在干什么</h2>
-    <p>把「一个人在自己电脑上改代码」和「一群人围绕代码协作」之间的桥，完整走一遍。走完之后，下面这些概念会有肌肉记忆，而不是停留在名词解释上。</p>
-    <ul class="clean">
-      <li><b>仓库</b>——代码和它全部历史的容器</li>
-      <li><b>提交</b>——一次有说明的、可回溯的改动</li>
-      <li><b>分支</b>——让多个人并行干活而不互相踩脚的机制</li>
-      <li><b>Pull Request</b>——把改动摆到桌面上，让别人逐行挑毛病</li>
-      <li><b>Issue</b>——把「想法」变成「可追踪的任务」</li>
+  <section id="notes">
+    <h2>学习笔记</h2>
+
+    <h3>Git / GitHub 协作流程（已走完一轮）</h3>
+    <ul>
+      <li class="done">✔ 创建仓库、写第一份 README</li>
+      <li class="done">✔ 开第一条分支，提第一个 Pull Request 并合并进 main</li>
+      <li class="done">✔ 提交第一个 Issue，把「想法」变成可追踪的任务</li>
+      <li class="done">✔ 用 GitHub Pages 把仓库变成公开网页</li>
     </ul>
+    <p>记住的三件事：提交信息写清楚；一个提交只做一件事；<strong>别提交密钥</strong>，推上去即使删掉，历史里也翻得出来。</p>
+
+    <h3>英语：每天一点，逐步推进</h3>
+    <p>目标是日常口语和出国旅行能聊得流利自然，看剧能听懂。做法是每天约 10 分钟：跟读、情景对话、听力挑战、开口说，再加每天 10 个单词的读写练习，带语音、例句和得分评价。</p>
+
+    <h3>AI 工具：装好就现场试</h3>
+    <p>新工具、新技能，装完立刻拿真实任务试一次，跑出结果才算数；限制和代价提前讲清，不好用就换。</p>
   </section>
 
-  <section id="flow">
-    <h2>一条完整的协作链路</h2>
+  <section id="workbench">
+    <h2>政府 AI 审计工作台</h2>
+    <p>一个面向政府审计的 AI 工作台，覆盖<strong>经济责任审计、财政审计、自然资源审计</strong>。它把审计人员的经验判断拆成可运行的模型，再把模型输出的疑点送回人工核实闭环。</p>
+
+    <div class="flow">
+      <span class="step">建项目</span><span class="arrow">→</span>
+      <span class="step">选模型试跑</span><span class="arrow">→</span>
+      <span class="step">导入脱敏数据</span><span class="arrow">→</span>
+      <span class="step">生成疑点</span><span class="arrow">→</span>
+      <span class="step">分派核实</span><span class="arrow">→</span>
+      <span class="step">挂证据</span><span class="arrow">→</span>
+      <span class="step">审计发现草稿</span><span class="arrow">→</span>
+      <span class="step">整改跟踪</span>
+    </div>
+
     <div class="grid">
-      <div class="card">
-        <span class="num">01</span>
-        <h3>拉下来</h3>
-        <p>把远程仓库完整复制到本地，包括全部历史。</p>
-        <code>git clone git@github.com:Yi1985-a/hello-workbuddy.git</code>
-      </div>
-      <div class="card">
-        <span class="num">02</span>
-        <h3>开分支</h3>
-        <p>永远不在 main 上直接改。分支名带语义，一眼看出要干什么。</p>
-        <code>git checkout -b feature/xxx</code>
-      </div>
-      <div class="card">
-        <span class="num">03</span>
-        <h3>提交</h3>
-        <p>一个提交只做一件事。信息写清楚，半年后自己还看得懂。</p>
-        <code>git commit -m "docs: 说明改了什么"</code>
-      </div>
-      <div class="card">
-        <span class="num">04</span>
-        <h3>推送</h3>
-        <p>把本地分支传到远程，别人才能看见。</p>
-        <code>git push -u origin feature/xxx</code>
-      </div>
-      <div class="card">
-        <span class="num">05</span>
-        <h3>提 PR</h3>
-        <p>发起合并请求，附上改动说明，请人逐行审阅。</p>
-        <code>网页上点 Create pull request</code>
-      </div>
-      <div class="card">
-        <span class="num">06</span>
-        <h3>合并</h3>
-        <p>评审通过后合进 main，删掉临时分支，同步回本地。</p>
-        <code>git checkout main &amp;&amp; git pull</code>
-      </div>
+      <div class="mini"><b>12 个审计模型</b><p>预算执行偏离、财政资金异常支付、供应商围标串标图谱、会议纪要合规审查、合同文本风险识别、自然资源红线阈值等，按审计类型和模型类别筛选。</p></div>
+      <div class="mini"><b>脱敏数据真跑</b><p>导入脱敏样本后模型真实判定：预览校验、调阈值、看命中规则和带数值的计算依据，勾选后导入为疑点。疑似身份证号、手机号等敏感格式会被拦截。</p></div>
+      <div class="mini"><b>核实闭环</b><p>疑点分派核实人、定期限、填核实结论，逾期醒目标记；确认后挂底稿编号、涉及金额和整改状态，生成带判定依据的发现草稿。</p></div>
+      <div class="mini"><b>试点效果看板</b><p>按项目看采纳率、不属实占比、逾期与整改，按模型看命中、导入、确认，用历史项目回放验证模型到底有没有用。</p></div>
+    </div>
+
+    <div class="note">
+      <strong>边界说清楚：</strong>AI 输出的只是待核实疑点，不作审计结论，必须人工核实后才能定性；云端只跑脱敏代称数据，真实审计材料等内网部署。
     </div>
   </section>
 
-  <section>
-    <h2>最容易踩的四个坑</h2>
-    <ol class="pits">
-      <li><b>把密钥提交上去。</b>密码、token、私钥一旦推送，即使立刻删除，commit 历史里仍然翻得出来，爬虫几分钟内就能抓走。所以 <code>.gitignore</code> 里第一件事就是挡掉它们。</li>
-      <li><b>提交信息写「update」。</b>等于什么都没说。半年后你想知道为什么改这一行，只能靠猜。</li>
-      <li><b>一个提交混好几件事。</b>把改格式和改逻辑塞在一起，出问题时没法只回滚其中一半。</li>
-      <li><b>在 main 上直接改。</b>没有分支就没有评审，没有评审就没有第二双眼睛。</li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>仓库结构</h2>
-    <pre class="tree">hello-workbuddy/
-├── README.md          项目说明与进度
-├── .gitignore         按技术栈分类的忽略规则
-└── docs/
-    ├── index.html     就是你现在看的这一页
-    └── style.css      样式</pre>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <p>由 <a href="https://www.workbuddy.cn">WorkBuddy</a> 协助搭建 · 托管于 GitHub Pages</p>
-  </div>
-</footer>
-
+  <footer>
+    <p>Yi1985-a · 由 GitHub Pages 托管 · 仓库 <a href="https://github.com/Yi1985-a/hello-workbuddy">hello-workbuddy</a></p>
+  </footer>
+</div>
 </body>
 </html>
