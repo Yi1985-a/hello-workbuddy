@@ -1,49 +1,75 @@
-# hello-workbuddy
+# hello-workbuddy · 个人主页与学习笔记
 
-我的第一个 GitHub 仓库，用于熟悉 Git / GitHub 的完整协作流程。
+这是 **Yi1985-a** 的个人主页源码仓库，用来记录 Git / GitHub、英语学习与 AI 工具实践，并介绍政府 AI 审计工作台的产品思路。
 
-## 这个仓库是干什么的
+页面是纯静态 HTML/CSS，不需要安装依赖或执行构建。
 
-不是要写什么正经项目，而是把「一个人在自己电脑上改代码」和「一群人围绕代码协作」这两件事之间的桥走一遍。
+**在线预览：** <https://yi1985-a.github.io/hello-workbuddy/>
 
-> **在线预览**：<https://yi1985-a.github.io/hello-workbuddy/>
-> 页面源码在 `docs/` 目录，由 GitHub Pages 托管。走完之后，下面这些概念你会有肌肉记忆：
+## 页面内容
 
-- 仓库（Repository）是什么
-- 提交（commit）在记录什么
-- 分支（branch）为什么能让人并行干活而不互相踩脚
-- Pull Request 为什么是协作的核心
-- Issue 怎么把「想法」变成「可追踪的任务」
+- **关于我**：审计工作方向与近期在做的事。
+- **学习笔记**：Git / GitHub 协作流程、英语学习和 AI 工具使用心得。
+- **政府 AI 审计工作台**：介绍工作台的业务范围、处理流程、模型能力与人工核实边界。
 
-## 当前进度
+> 本仓库只包含个人主页和工作台介绍页，不包含政府 AI 审计工作台的应用程序、模型代码或真实审计数据。AI 输出仅作为待核实疑点，不能直接作为审计结论。
 
-- [x] 创建仓库
-- [x] 写第一份 README
-- [x] 提交第一个 Issue
-- [x] 开第一条分支
-- [x] 提第一个 Pull Request
-- [x] 合并进 main
+## 两个仓库的分工
 
-> 第一个 PR：[#1](https://github.com/Yi1985-a/hello-workbuddy/pull/1) —— 从 `feature/update-readme` 合入 `main`。
+| 仓库 | 可见性 | 用途 | 线上页面来源 |
+| --- | --- | --- | --- |
+| [Yi1985-a/hello-workbuddy](https://github.com/Yi1985-a/hello-workbuddy) | 公开 | 正式主页源码，持续维护和更新 | 是 |
+| `Yi1985-a/hello-workbuddy-private-backup` | 私有 | 保存公开仓库的文件快照，作为备份 | 否 |
 
-## 常用命令速查
+- GitHub Pages 只从公开仓库的 `main` 分支 `docs/` 目录发布。
+- 私有备份没有启用 Pages，修改它不会更新线上主页。
+- 两个仓库的提交历史彼此独立；更新公开主页后，需要单独同步私有备份，不能视为自动镜像。
 
-```bash
-git clone git@github.com:Yi1985-a/hello-workbuddy.git   # 拉到本地
-git checkout -b feature/first-change                    # 开分支
-git add . && git commit -m "说明这次改了什么"            # 提交
-git push -u origin feature/first-change                 # 推上去
+## 目录结构
+
+```text
+hello-workbuddy/
+├── README.md
+├── .gitignore
+└── docs/
+    └── index.html
 ```
 
-提 PR、评审、合并这几步在网页上做更直观。
+`docs/index.html` 同时包含页面内容和内嵌样式，发布时不需要额外资源。`.gitignore` 用于阻止环境变量、密钥、日志和常见构建产物被误提交。
 
-## 几条踩过的坑
+## 本地预览
 
-1. **别提交密钥。** 密码、token、私钥一旦推上去，即使立刻删掉，commit 历史里仍然能翻出来，爬虫几分钟内就会抓走。
-2. **提交信息写清楚。** 半年后回头看 `update`、`fix bug` 这种信息，等于什么都没说。
-3. **一个提交只做一件事。** 把「改格式」和「改逻辑」混在一个 commit 里，出问题时没法回滚其中一半。
-4. **分支名带语义。** `feature/xxx`、`fix/xxx`、`docs/xxx` 比 `test1`、`new` 有用得多。
+可以直接用浏览器打开 `docs/index.html`，也可以在仓库根目录启动任意静态文件服务器。例如：
 
-## 说明
+```bash
+python -m http.server 8000 --directory docs
+```
 
-本仓库由 [WorkBuddy](https://www.workbuddy.cn) 协助搭建，内容用于学习记录。
+然后访问 <http://localhost:8000/>。
+
+## 修改与发布
+
+建议先在分支上修改，再通过 Pull Request 合入 `main`：
+
+```bash
+git clone https://github.com/Yi1985-a/hello-workbuddy.git
+cd hello-workbuddy
+git checkout -b docs/update-home
+# 编辑 docs/index.html
+git add docs/index.html
+git commit -m "docs: 更新主页内容"
+git push -u origin docs/update-home
+```
+
+合并进公开仓库的 `main` 后，GitHub Pages 会自动从 `main/docs` 重新构建并发布。
+
+## 维护约定
+
+- 公开仓库是唯一正式版本；私有备份只保存文件快照。
+- 不提交密码、Token、私钥、真实审计材料或其他敏感数据。
+- 提交信息说明具体改动；一次提交只完成一件事。
+- 修改页面后同时检查桌面端与手机端显示效果。
+
+## 学习记录
+
+仓库历史保留了从创建仓库、写 README、开分支、提 Issue 和 Pull Request，到启用 GitHub Pages 的完整实践过程。早期 Git 学习流程由 [WorkBuddy](https://www.workbuddy.cn) 协助搭建，后续内容持续更新。
